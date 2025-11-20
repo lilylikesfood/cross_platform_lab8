@@ -11,6 +11,25 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		FB35909F19A946CE83C20C3E /* AntDesign.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4FBF1849DBA74BAD9CCDFC05 /* AntDesign.ttf */; };
+		2FE43353FFC34C10893842F5 /* Entypo.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5EB768AA59894C89AA6C36CC /* Entypo.ttf */; };
+		84780540956A446EB4B55024 /* EvilIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 95DC9C6EBB2B4FBFB3351FD5 /* EvilIcons.ttf */; };
+		0A6EAA9323994CA7B673620C /* Feather.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D066CD21FFC64F3EAC96BEF5 /* Feather.ttf */; };
+		1A01B31A81D04CF383F5A60C /* FontAwesome.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E1872A2CA30B4D2983CBB580 /* FontAwesome.ttf */; };
+		ED9D2C68BEDB48C282025181 /* FontAwesome5_Brands.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1D342CC7514547578425BCA5 /* FontAwesome5_Brands.ttf */; };
+		6FFFBD3CA2A7464D90D593D3 /* FontAwesome5_Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 53C3E4935AE74F1DB691EDF6 /* FontAwesome5_Regular.ttf */; };
+		6D26656FC6D94140ABF144A7 /* FontAwesome5_Solid.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 680E2927CEB0479BB5CCFA16 /* FontAwesome5_Solid.ttf */; };
+		8624B43343D94FDCA62D269D /* FontAwesome6_Brands.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 18A20F84E4574465964B4666 /* FontAwesome6_Brands.ttf */; };
+		9D912A2364A0476094054238 /* FontAwesome6_Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B7E1293E3DD844E9B0F1CD52 /* FontAwesome6_Regular.ttf */; };
+		565EFB1E617C43FF9264FD49 /* FontAwesome6_Solid.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3E46A3E986FB442CB69B462B /* FontAwesome6_Solid.ttf */; };
+		58A4B530995D481F8A99F965 /* Fontisto.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2FB816893BCC46C6BCAF338E /* Fontisto.ttf */; };
+		37A36B2013754C7AA7A2A0FB /* Foundation.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9B1D25649CF145DFA2D328F2 /* Foundation.ttf */; };
+		9576B1F87B604EEB8DCA00FA /* Ionicons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7492DBFCC2254A97AA3AF282 /* Ionicons.ttf */; };
+		440175FC011F42FD8CDFEB9A /* MaterialCommunityIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D3A17FE2A36C4239BDFECCD7 /* MaterialCommunityIcons.ttf */; };
+		BF9090F2BD5A449B875A8B5F /* MaterialIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CE6FA2468D08429FACBFC62E /* MaterialIcons.ttf */; };
+		6661297C726D4C4092A96DF1 /* Octicons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 702B62A2AA26490B912205EE /* Octicons.ttf */; };
+		F743F1EED0CB48EAA39E0463 /* SimpleLineIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3A5376A1F7834B82ABF8D956 /* SimpleLineIcons.ttf */; };
+		5A87E780849048BDB226D20A /* Zocial.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D39B54CF0B2D402D9B520BB4 /* Zocial.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +43,25 @@
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = multiScreen/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = multiScreen/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		4FBF1849DBA74BAD9CCDFC05 /* AntDesign.ttf */ = {isa = PBXFileReference; name = "AntDesign.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/AntDesign.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5EB768AA59894C89AA6C36CC /* Entypo.ttf */ = {isa = PBXFileReference; name = "Entypo.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/Entypo.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		95DC9C6EBB2B4FBFB3351FD5 /* EvilIcons.ttf */ = {isa = PBXFileReference; name = "EvilIcons.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/EvilIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D066CD21FFC64F3EAC96BEF5 /* Feather.ttf */ = {isa = PBXFileReference; name = "Feather.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/Feather.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E1872A2CA30B4D2983CBB580 /* FontAwesome.ttf */ = {isa = PBXFileReference; name = "FontAwesome.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1D342CC7514547578425BCA5 /* FontAwesome5_Brands.ttf */ = {isa = PBXFileReference; name = "FontAwesome5_Brands.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome5_Brands.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		53C3E4935AE74F1DB691EDF6 /* FontAwesome5_Regular.ttf */ = {isa = PBXFileReference; name = "FontAwesome5_Regular.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome5_Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		680E2927CEB0479BB5CCFA16 /* FontAwesome5_Solid.ttf */ = {isa = PBXFileReference; name = "FontAwesome5_Solid.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome5_Solid.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		18A20F84E4574465964B4666 /* FontAwesome6_Brands.ttf */ = {isa = PBXFileReference; name = "FontAwesome6_Brands.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome6_Brands.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		B7E1293E3DD844E9B0F1CD52 /* FontAwesome6_Regular.ttf */ = {isa = PBXFileReference; name = "FontAwesome6_Regular.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome6_Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3E46A3E986FB442CB69B462B /* FontAwesome6_Solid.ttf */ = {isa = PBXFileReference; name = "FontAwesome6_Solid.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome6_Solid.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		2FB816893BCC46C6BCAF338E /* Fontisto.ttf */ = {isa = PBXFileReference; name = "Fontisto.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/Fontisto.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9B1D25649CF145DFA2D328F2 /* Foundation.ttf */ = {isa = PBXFileReference; name = "Foundation.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/Foundation.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7492DBFCC2254A97AA3AF282 /* Ionicons.ttf */ = {isa = PBXFileReference; name = "Ionicons.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/Ionicons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D3A17FE2A36C4239BDFECCD7 /* MaterialCommunityIcons.ttf */ = {isa = PBXFileReference; name = "MaterialCommunityIcons.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/MaterialCommunityIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CE6FA2468D08429FACBFC62E /* MaterialIcons.ttf */ = {isa = PBXFileReference; name = "MaterialIcons.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/MaterialIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		702B62A2AA26490B912205EE /* Octicons.ttf */ = {isa = PBXFileReference; name = "Octicons.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/Octicons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3A5376A1F7834B82ABF8D956 /* SimpleLineIcons.ttf */ = {isa = PBXFileReference; name = "SimpleLineIcons.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/SimpleLineIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		D39B54CF0B2D402D9B520BB4 /* Zocial.ttf */ = {isa = PBXFileReference; name = "Zocial.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/Zocial.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -74,6 +112,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				DDA608BAD4B8464D90214998 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -96,6 +135,33 @@
 			);
 			path = Pods;
 			sourceTree = "<group>";
+		};
+		DDA608BAD4B8464D90214998 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				4FBF1849DBA74BAD9CCDFC05 /* AntDesign.ttf */,
+				5EB768AA59894C89AA6C36CC /* Entypo.ttf */,
+				95DC9C6EBB2B4FBFB3351FD5 /* EvilIcons.ttf */,
+				D066CD21FFC64F3EAC96BEF5 /* Feather.ttf */,
+				E1872A2CA30B4D2983CBB580 /* FontAwesome.ttf */,
+				1D342CC7514547578425BCA5 /* FontAwesome5_Brands.ttf */,
+				53C3E4935AE74F1DB691EDF6 /* FontAwesome5_Regular.ttf */,
+				680E2927CEB0479BB5CCFA16 /* FontAwesome5_Solid.ttf */,
+				18A20F84E4574465964B4666 /* FontAwesome6_Brands.ttf */,
+				B7E1293E3DD844E9B0F1CD52 /* FontAwesome6_Regular.ttf */,
+				3E46A3E986FB442CB69B462B /* FontAwesome6_Solid.ttf */,
+				2FB816893BCC46C6BCAF338E /* Fontisto.ttf */,
+				9B1D25649CF145DFA2D328F2 /* Foundation.ttf */,
+				7492DBFCC2254A97AA3AF282 /* Ionicons.ttf */,
+				D3A17FE2A36C4239BDFECCD7 /* MaterialCommunityIcons.ttf */,
+				CE6FA2468D08429FACBFC62E /* MaterialIcons.ttf */,
+				702B62A2AA26490B912205EE /* Octicons.ttf */,
+				3A5376A1F7834B82ABF8D956 /* SimpleLineIcons.ttf */,
+				D39B54CF0B2D402D9B520BB4 /* Zocial.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+			path = "";
 		};
 /* End PBXGroup section */
 
@@ -159,6 +225,25 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				FB35909F19A946CE83C20C3E /* AntDesign.ttf in Resources */,
+				2FE43353FFC34C10893842F5 /* Entypo.ttf in Resources */,
+				84780540956A446EB4B55024 /* EvilIcons.ttf in Resources */,
+				0A6EAA9323994CA7B673620C /* Feather.ttf in Resources */,
+				1A01B31A81D04CF383F5A60C /* FontAwesome.ttf in Resources */,
+				ED9D2C68BEDB48C282025181 /* FontAwesome5_Brands.ttf in Resources */,
+				6FFFBD3CA2A7464D90D593D3 /* FontAwesome5_Regular.ttf in Resources */,
+				6D26656FC6D94140ABF144A7 /* FontAwesome5_Solid.ttf in Resources */,
+				8624B43343D94FDCA62D269D /* FontAwesome6_Brands.ttf in Resources */,
+				9D912A2364A0476094054238 /* FontAwesome6_Regular.ttf in Resources */,
+				565EFB1E617C43FF9264FD49 /* FontAwesome6_Solid.ttf in Resources */,
+				58A4B530995D481F8A99F965 /* Fontisto.ttf in Resources */,
+				37A36B2013754C7AA7A2A0FB /* Foundation.ttf in Resources */,
+				9576B1F87B604EEB8DCA00FA /* Ionicons.ttf in Resources */,
+				440175FC011F42FD8CDFEB9A /* MaterialCommunityIcons.ttf in Resources */,
+				BF9090F2BD5A449B875A8B5F /* MaterialIcons.ttf in Resources */,
+				6661297C726D4C4092A96DF1 /* Octicons.ttf in Resources */,
+				F743F1EED0CB48EAA39E0463 /* SimpleLineIcons.ttf in Resources */,
+				5A87E780849048BDB226D20A /* Zocial.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
